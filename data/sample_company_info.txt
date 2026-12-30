@@ -1,0 +1,16 @@
+Company Overview: NovaTech Cloud Solutions
+NovaTech Cloud Solutions provides managed cloud infrastructure, automated backups, and 24/7 developer support for growing SaaS teams.
+
+Support Hours & Contact:
+Our standard customer support team is available Monday through Friday, 9:00 AM to 6:00 PM EST. Enterprise plan customers receive 24/7 priority support with a guaranteed 15-minute initial response time. You can reach us at support@novatechcloud.example.com or through the customer portal.
+
+Pricing & Plans:
+- Starter Plan: $29/month. Includes 2 vCPUs, 4 GB RAM, 50 GB SSD storage, and daily automated backups retained for 7 days.
+- Pro Plan: $79/month. Includes 4 vCPUs, 16 GB RAM, 200 GB SSD storage, hourly automated backups retained for 30 days, and staging environments.
+- Enterprise Plan: Custom pricing starting at $299/month. Includes dedicated clusters, SOC 2 compliance reports, custom SLAs, and a dedicated account manager.
+
+Refund & Cancellation Policy:
+All monthly plans can be canceled at any time from the billing dashboard with no cancellation fees. We offer a 14-day money-back guarantee for first-time subscribers. Refunds are processed back to the original payment method within 5 to 7 business days.
+
+Security & Data Privacy:
+All customer data is encrypted at rest using AES-256 and in transit using TLS 1.3. Backups are stored in geographically redundant data centers. We never sell or share customer data with third parties.
